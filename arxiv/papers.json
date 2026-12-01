@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-11-30T05:12:19.005021Z",
+  "generated_at": "2026-12-01T05:14:22.654589Z",
   "papers": [
+    {
+      "id": "2611.40221",
+      "title": "PedsFM: Learning Pediatric Trajectories at Native Physiological Resolution with a Hybrid Discrete-Continuous Architecture",
+      "authors": [
+        "Daniela Chanci",
+        "Baraa Abed",
+        "Mehak Arora",
+        "Henry P. Foote",
+        "Kush Narang",
+        "Noah Stanco",
+        "Tasnuba Islam",
+        "Alexandre T. Rotta",
+        "Christoph P. Hornik",
+        "Ioannis Koutroulis",
+        "Jennifer A. Muszynski",
+        "Mark S. Wainwright",
+        "Akira Nishisaki",
+        "Sanjiv D. Meta",
+        "Neel Shah",
+        "Daniel Tawfik",
+        "Shu-Ling Chong",
+        "Jan Hau Lee",
+        "Aaron Kornblith",
+        "Chris A. Rees",
+        "Stephanie Brown",
+        "Rishikesan Kamaleswaran"
+      ],
+      "abstract": "Electronic health record (EHR) foundation models leverage self-supervised learning to extract clinically actionable insights without task-specific labeling. However, existing models are primarily developed and validated in adults, often discretize continuous physiological measurements, and exclude dense signals such as vital signs. These limitations are particularly relevant in pediatrics, where numerical variables are strongly age-dependent and children remain underrepresented in machine learning research. We introduce PedsFM, a pediatric-specific, decoder-only generative foundation model that jointly represents discrete clinical events and continuous physiological measurements at their native numerical resolution through dedicated embedding pathways and dual prediction heads. PedsFM was pretrained on 65,228 hospitalizations involving pediatric intensive care unit admissions across three U.S. hospitals, comprising 237 million training tokens. We evaluated generative plausibility, zero-shot probabilistic prediction of clinical outcomes, and representation learning via linear probing. Generated vital sign trajectories were physiologically plausible and outperformed a carry-forward baseline for most vitals, while medication-conditioned generation produced pharmacologically coherent physiological shifts. Zero-shot predictions outperformed a supervised, task-specific XGBoost baseline for four laboratory abnormality tasks. Mean-pooled representations achieved comparable performance for early in-hospital mortality and vasopressor initiation and outperformed last-token representations across all six tasks. These findings suggest that resolution-preserving, hybrid generative modeling can extract clinically meaningful insights from pediatric critical care trajectories without task-specific training, motivating further development of pediatric-specific foundation models.",
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.40221",
+      "pdf_url": "https://arxiv.org/pdf/2611.40221.pdf"
+    },
     {
       "id": "2611.33788",
       "title": "InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories",
@@ -70,9 +106,9 @@
         "Pengyu Hong",
         "Li Zhou"
       ],
-      "abstract": "A digital twin of a patient in intensive care would forecast the patient's course and what a treatment would change. Generative event models, trained to continue a patient's electronic health record (EHR), have been proposed as a path toward such twins. We trained TWICE, a 79M-parameter decoder-only transformer, on the ICU records of one academic health system (127,332 training patients and 1.57 billion tokens). We evaluated it on clinical prediction tasks, generation fidelity, individual trajectories and counterfactual validation. Reading 19 clinical outcomes off 50 simulated futures, with no task-specific training, TWICE matched the best of 144 supervised configurations on held-out patients (mean AUROC 0.836 vs. 0.834). It led on events that change care within a day and trailed on death. With the training data fixed, more and longer simulated futures were worth more than a 6.8-fold larger model. Its generated records matched real ones closely and were as specific to each patient as its own variability allowed. Its predicted risk rose as events approached. Pre-specified controls showed that it reproduced the side effects of drugs and was barely moved by an inert drug. On the values that treatments are given to correct, however, an opposite treatment moved its forecasts like the right one. TWICE forecasts ICU events about as well as task-specific models, and we see it as a step toward a digital twin of the ICU patient.",
+      "abstract": "A digital twin of a patient in intensive care would forecast the patient's course and what a treatment would change. Generative event models, trained to continue a patient's electronic health record (EHR), have been proposed as a path toward such twins. We trained TWICE, a 79M-parameter decoder-only transformer, on the ICU records of one academic health system (127,332 training patients and 1.57 billion tokens). We evaluated it on clinical prediction tasks, generation fidelity, individual trajectories and counterfactual validation. Reading 19 clinical outcomes off 50 simulated futures, with no task-specific training, TWICE matched the best of 144 supervised configurations on held-out patients (mean AUROC 0.836 vs. 0.834). It led on events that change care within a day and trailed on death. Transferred without retraining to two public ICU databases, it matched the supervised model on MIMIC-IV and outperformed it on eICU. With the training data fixed, more and longer simulated futures were worth as much as or more than a 6.8-fold larger model. Its generated records matched real ones closely and were as specific to each patient as its own variability allowed. Its predicted risk rose as events approached. Pre-specified controls showed that it reproduced the side effects of drugs and was barely moved by an inert drug. On the values that treatments are given to correct, however, an opposite treatment moved its forecasts like the right one. TWICE forecasts ICU events about as well as task-specific models, and we see it as a step toward a digital twin of the ICU patient.",
       "published": "2026-11-20",
-      "updated": "2026-11-24",
+      "updated": "2026-11-29",
       "categories": [
         "cs.LG"
       ],
@@ -978,29 +1014,6 @@
       ],
       "arxiv_url": "https://arxiv.org/abs/2606.17106",
       "pdf_url": "https://arxiv.org/pdf/2606.17106.pdf"
-    },
-    {
-      "id": "2606.09030",
-      "title": "TRIAGE: Dialectical LLM Reasoning for Explainable Risk Prediction on Irregularly Sampled Medical Time Series",
-      "authors": [
-        "Hyeongwon Jang",
-        "Gyouk Chu",
-        "Changhun Kim",
-        "Hangyul Yoon",
-        "Jeonguk Lee",
-        "Eunho Yang",
-        "Joonhyung Park"
-      ],
-      "abstract": "Clinical early warning systems built on irregularly sampled medical time series (ISMTS) from electronic health records must deliver continuous risk scores for patient triage as well as interpretable rationales that clinicians can verify. Large language models (LLMs) are uniquely positioned for both, deriving risk from their output probabilities and rationales from their medical knowledge. However, we find that conventional LLM reasoning collapses graded risk into overconfident predictions and thereby undermines the cross-patient comparability on which triage depends. We refer to this failure mode as risk polarization and identify two underlying behaviors: early commitment to a single outcome, and one-sided reasoning that focuses only on the evidence for that outcome. To address this, we propose TRIAGE, a framework that trains an LLM to reason dialectically over competing clinical outcomes by eliciting outcome-specific rationales. This dialectical formulation mitigates risk polarization, enabling a single LLM to jointly provide explicit clinical rationales and risk scores comparable across patients. Across five ISMTS benchmarks, TRIAGE improves mean AUPRC by 17.0% and reduces mean calibration error by 82.8% relative to the competitive LLM-based baseline, while surpassing the strongest ISMTS baseline by 3.5% in mean AUPRC.",
-      "published": "2026-06-08",
-      "updated": "2026-10-01",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_url": "https://arxiv.org/abs/2606.09030",
-      "pdf_url": "https://arxiv.org/pdf/2606.09030.pdf"
     }
   ]
 }
