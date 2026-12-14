@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-13T05:11:21.344559Z",
+  "generated_at": "2026-12-14T05:13:48.411217Z",
   "papers": [
+    {
+      "id": "2612.18908",
+      "title": "cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction",
+      "authors": [
+        "Yiran Wang",
+        "Jihoon Kim"
+      ],
+      "abstract": "Early prediction of sepsis from electronic health records is challenging because clinical time series are sparse, irregularly sampled, and heavily affected by missingness. We propose a continuous-time Transformer framework that explicitly models patient trajectories along clinical time. The model integrates missingness-aware token representations with neural ordinary differential equation (ODE)-based latent dynamics, allowing latent states to evolve continuously between observation times. This formulation enables more faithful modeling of irregular clinical events compared to conventional discrete-time architectures. We evaluate the approach on an ICU cohort in MIMIC-IV across multiple prediction horizons prior to sepsis onset. At the 24-hour prediction horizon, the model achieves a mean test AUROC of 0.753 and a mean test AUPRC of 0.782, outperforming the compared baselines. These results demonstrate that combining Transformer representations with continuous-time latent dynamics provides an effective approach to modeling irregular clinical time series and improving early sepsis risk prediction.",
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.18908",
+      "pdf_url": "https://arxiv.org/pdf/2612.18908.pdf"
+    },
     {
       "id": "2612.09457",
       "title": "Simulating the Patient, Not Just the Population: Aligning Autoregressive Patient Simulators for Clinical Faithfulness",
@@ -991,23 +1007,6 @@
       ],
       "arxiv_url": "https://arxiv.org/abs/2606.23301",
       "pdf_url": "https://arxiv.org/pdf/2606.23301.pdf"
-    },
-    {
-      "id": "2606.19183",
-      "title": "Language Models as Interfaces, Not Oracles: A Hybrid LLM-ML System for Pediatric Appendicitis",
-      "authors": [
-        "Soheyl Bateni",
-        "Maryam Abdolali"
-      ],
-      "abstract": "Large language models (LLMs) can make clinical decision support more accessible by interpreting free-text documentation, but their direct use as diagnostic engines is limited by sensitivity to prompts, information order, and plausible but incorrect outputs. Structured machine-learning models offer more stable risk prediction, yet they require tabular inputs that are difficult to integrate with narrative clinical workflows. We present ClaMPAPP (Clinical Language-assisted Machine-learning Pipeline for Appendicitis), a hybrid system that uses an LLM as an interface rather than as the final decision-maker. ClaMPAPP extracts schema-constrained clinical features from note-like narratives, applies deterministic plausibility checks, and passes validated features to an XGBoost classifier trained on clinical, laboratory, and ultrasound variables. We evaluated ClaMPAPP on two independent pediatric appendicitis cohorts from German hospitals and compared it with end-to-end LLM baselines, including open-source and proprietary models. To preserve ground truth while testing free-text input, narratives were generated from structured electronic health records through template rendering and constrained LLM rewriting, with additional sentence-order permutation to assess positional robustness. ClaMPAPP achieved the strongest overall diagnostic performance in both internal and external validation while minimizing missed appendicitis cases, the key safety concern in acute triage. End-to-end LLMs showed unstable sensitivity-specificity trade-offs and greater degradation under narrative reordering. These results support an LLM-as-interface, ML-as-predictor design that separates natural-language usability from predictive inference and provides a more auditable pathway for clinical decision support.",
-      "published": "2026-06-17",
-      "updated": "2026-06-17",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "arxiv_url": "https://arxiv.org/abs/2606.19183",
-      "pdf_url": "https://arxiv.org/pdf/2606.19183.pdf"
     }
   ]
 }
