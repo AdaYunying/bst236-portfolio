@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-14T05:13:48.411217Z",
+  "generated_at": "2026-12-15T05:12:58.936870Z",
   "papers": [
+    {
+      "id": "2612.19656",
+      "title": "Simulating Patient Trajectories at Health-System Scale with a Generative EHR Foundation Model",
+      "authors": [
+        "Pawel Renc",
+        "Florent Pollet",
+        "Matthew McDermott",
+        "Pedram Heidari",
+        "David W. Bates",
+        "Arkadiusz Sitek"
+      ],
+      "abstract": "Generative electronic health record (EHR) foundation models simulate time-ordered future clinical trajectories from which event probabilities can be estimated. Using EHR data from a source population of more than 6 million patients at Mass General Brigham (MGB), we pretrained one generative model, ETHOS, on eligible adult records from 2000 through 2024 and evaluated it without task-specific fine-tuning across 43 acute-care tasks spanning outpatient, emergency, inpatient and intensive care. For post-cutoff prediction times and outcome windows (2025-2026), ETHOS derived each risk as the share of resolved simulated trajectories containing the outcome across returning patients, held-out patients and patients at a community hospital whose records were excluded from training. Against a benchmark of 43 task-specific models selected with MEDS-TAB AutoML, ETHOS matched or exceeded discrimination on 40 tasks in returning patients and all 43 in each of the other two cohorts, sustaining 1-year office-visit discrimination as the benchmark declined (AUC 0.786 versus 0.687 for emergency visit or admission). Updating histories 24 hours after office visits improved discrimination across all 16 office-visit tasks, with ETHOS-ARES providing event-level interpretability by showing which newly recorded findings shifted predicted risk. Discrimination remained comparatively stable after the training cutoff, although long-horizon absolute risks were overestimated. Independent evaluations of the Epic risk prediction systems at MGB provided context, with different patient samples and outcome definitions precluding paired comparisons. These findings show that one pretrained model can unify acute-care prediction and dynamic post-visit updating by simulating structured future care trajectories, establishing a foundation for broader trajectory-based decision support warranting dedicated validation.",
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.19656",
+      "pdf_url": "https://arxiv.org/pdf/2612.19656.pdf"
+    },
     {
       "id": "2612.18908",
       "title": "cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction",
@@ -986,27 +1007,6 @@
       ],
       "arxiv_url": "https://arxiv.org/abs/2607.06163",
       "pdf_url": "https://arxiv.org/pdf/2607.06163.pdf"
-    },
-    {
-      "id": "2606.23301",
-      "title": "EHR-Complex: Benchmarking Medical Agents for Complex Clinical Reasoning",
-      "authors": [
-        "Yitong Qiao",
-        "Lei Liu",
-        "Yue Shen",
-        "Jian Wang",
-        "Jinjie Gu",
-        "Zhixuan Chu",
-        "Kui Ren"
-      ],
-      "abstract": "Clinical agents promise to democratize access to electronic health records (EHRs), yet existing benchmarks fail to reflect the complexity of practical EHR analysis, e.g., often operating on idealized, clean EHRs via static SQL generation rather than interactive execution. In this work, we introduce EHR-Complex, a large-scale benchmark designed for interactive clinical database reasoning. Built on the large MIMIC-IV substrate (365K patients, 31 tables, 500M+ records), EHR-Complex comprises about 52K tasks spanning six clinical intents, supporting both patient-level and population-level queries, where each task requires an agent to interact with a sandboxed environment by executing SQL queries or Python code. Notably, EHR-Complex considers the real-world SQL task complexity for longitudinal multi-table aggregation and compositional reasoning, resulting in 31.93 SQL structural components per query on average. Evaluation results on EHR-Complex reveal the clinical difficulty of these EHR reasoning scenarios, with the top-performing model achieving only 62.3% exact-match accuracy. Pass^k consistency drops below 50% for nearly all evaluated models at k=4, exposing broad stochastic fragility. A fine-grained analysis of more than 3,800 failed trajectories for representative LLMs reveals three dominant failure modes: SQL logic errors, medical-code lookup failures, and semantic misunderstandings. EHR-Complex provides a rigorous testbed for clinical agents and highlights remaining gaps in robust reasoning for large-scale EHR analysis.",
-      "published": "2026-06-22",
-      "updated": "2026-06-22",
-      "categories": [
-        "cs.AI"
-      ],
-      "arxiv_url": "https://arxiv.org/abs/2606.23301",
-      "pdf_url": "https://arxiv.org/pdf/2606.23301.pdf"
     }
   ]
 }
